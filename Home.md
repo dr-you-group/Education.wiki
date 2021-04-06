@@ -14,3 +14,5 @@ Education wiki for Dr-You-Group
 [생활코딩](https://youtu.be/tocFib6Ytls)
 
 # Data Science Exercise
+
+[예제](https://github.com/dr-you-group/Education/wiki/%EC%BD%94%EB%94%A9-%EB%8F%84%EC%9E%A5)
