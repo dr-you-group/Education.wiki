@@ -13,3 +13,4 @@ Education wiki for Dr-You-Group
 [드림코딩](https://youtu.be/Z9dvM7qgN9s)
 [생활코딩](https://youtu.be/tocFib6Ytls)
 
+# Data Science Exercise
